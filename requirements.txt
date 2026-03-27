@@ -1,0 +1,7 @@
+pandas
+requests
+streamlit
+plotly
+python-dotenv
+sqlalchemy
+pytest
